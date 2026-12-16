@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us | POTS</title>
+<meta name="description" content="Ask about prices, stock, delivery or a bulk order.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="css/style.css?v=1797400701">
+</head>
+<body>
+<header><div class="hbar">
+ <a class="logo" href="index.html"><img src="assets/icon.svg" width="34" height="34" alt=""><span>POTS<small>Ceramic pots and planters</small></span></a>
+ <nav id="nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About us</a>
+  <div class="dd" id="dd"><button type="button" class="ddb" id="ddb" aria-expanded="false" aria-controls="mega">Products <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+   <div class="mega" id="mega">
+       <a href="indoor-living.html"><img src="assets/pots/ode42-244a57.svg" alt=""><div><b>Indoor living and dining</b><span>28 pots</span></div></a>
+       <a href="balconies.html"><img src="assets/pots/od41-be56ea.svg" alt=""><div><b>Balconies and patios</b><span>49 pots</span></div></a>
+       <a href="entryways.html"><img src="assets/pots/od17-e2bdfe.svg" alt=""><div><b>Entryways</b><span>39 pots</span></div></a>
+       <a href="courtyards.html"><img src="assets/pots/oda19-efc0dc.svg" alt=""><div><b>Courtyards and outdoors</b><span>41 pots</span></div></a>
+       <a class="all arrow" href="products.html">View all products</a>
+   </div></div>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html" class="on" aria-current="page">Contact us</a>
+ </nav>
+ <a class="btn hcta" href="contact.html">Get a quote</a>
+ <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="14" viewBox="0 0 20 14"><path d="M0 1h20M0 7h20M0 13h20" stroke="currentColor" stroke-width="2"/></svg></button>
+</div></header>
+<main>
+<div class="ph-head"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a> / Contact us</div><h1>Let's talk about your project</h1><p>Ask about prices, stock, delivery or a bulk order.</p></div></div></div>
+<div class="band"><div class="wrap cgrid">
+ <aside class="cinfo">
+  <h3>Visit or reach us</h3>
+  <dl style="margin:0;display:grid;gap:18px">   <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="#a9c3b0" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><dt>Phone / WhatsApp</dt><dd><span class="ph">Your phone number</span></dd></div></div>
+     <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="#a9c3b0" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><dt>Email</dt><dd><span class="ph">Your email address</span></dd></div></div>
+     <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="#a9c3b0" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><dt>Showroom</dt><dd><span class="ph">Your address</span></dd></div></div>
+     <div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="#a9c3b0" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><dt>Opening hours</dt><dd><span class="ph">Your days and hours</span></dd></div></div>
+  </dl>
+  <div class="map">Map appears here once the address is added</div>
+ </aside>
+ <form method="post" id="form" action="contact.html#form" data-preview>
+  <h3>Send an enquiry</h3>
+    <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <div class="two"><label>Full name<input name="name" required maxlength="120" autocomplete="name" value=""></label><label>Phone or email<input name="reach" required maxlength="190" value=""></label></div>
+  <div role="group" aria-labelledby="pkl"><div id="pkl" style="font-weight:600;font-size:15px;margin-bottom:8px">Where will the pots go?</div><div class="picks"><label><input type="checkbox" name="spaces[]" value="indoor-living"><span>Indoor living and dining</span></label><label><input type="checkbox" name="spaces[]" value="balconies"><span>Balconies and patios</span></label><label><input type="checkbox" name="spaces[]" value="entryways"><span>Entryways</span></label><label><input type="checkbox" name="spaces[]" value="courtyards"><span>Courtyards and outdoors</span></label><label><input type="checkbox" name="spaces[]" value="project"><span>Commercial project</span></label></div></div>
+  <label>Product codes (optional)<input name="codes" id="codes" maxlength="255" placeholder="e.g. OD16, ODE5, ODA34" value=""></label>
+  <label>Message<textarea name="message" maxlength="4000" placeholder="Quantities, project details, delivery area"></textarea></label>
+  <div><button class="btn arrow" type="submit">Send enquiry</button></div>
+ </form>
+</div></div>
+</main>
+<footer><div class="wrap">
+ <div class="fgrid">
+  <div><a class="logo" href="index.html" style="color:#fff;padding:0"><img src="assets/icon.svg" width="34" height="34" alt="">POTS</a><p style="margin-top:16px;color:#aebfb4;font-size:15px;max-width:34ch">Ceramic pots and planters for indoor living, balconies, entryways and courtyards.</p></div>
+  <div><h4>Products</h4><a href="indoor-living.html">Indoor living and dining</a><a href="balconies.html">Balconies and patios</a><a href="entryways.html">Entryways</a><a href="courtyards.html">Courtyards and outdoors</a></div>
+  <div><h4>Company</h4><a href="about.html">About us</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact us</a></div>
+  <div><h4>Visit</h4><p style="color:#aebfb4;font-size:15px">Address, phone and opening hours to be added.</p></div>
+ </div>
+ <div class="fbot"><span>© 2026 POTS</span><span>Design preview. Forms are switched off here.</span></div>
+</div></footer>
+<script src="js/main.js?v=1797400701"></script>
+</body>
+</html>
