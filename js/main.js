@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   const $ = id => document.getElementById(id), query = new URLSearchParams(location.search);
 
   /* menu */
@@ -75,4 +75,34 @@
     e.preventDefault();
     if (!f.querySelector('.flash')) f.insertAdjacentHTML('beforeend', '<div class="flash" role="status">This is a design preview, so nothing was sent.</div>');
   }));
+  /* home photo slideshow */
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const slides = $('slides');
+  if (slides) {
+    const pics = [...slides.querySelectorAll('a')], dots = [...slides.querySelectorAll('[data-s]')], pause = $('spause');
+    let at = 0, timer = 0;
+    const go = n => {
+      at = (n + pics.length) % pics.length;
+      pics.forEach((p, k) => p.classList.toggle('on', k === at));
+      dots.forEach((b, k) => b.setAttribute('aria-current', k === at));
+    };
+    const play = on => {
+      clearInterval(timer);
+      timer = on ? setInterval(() => go(at + 1), 6000) : 0;
+      document.body.classList.toggle('still', !on);
+      pause.textContent = on ? '\u275A\u275A' : '\u25B6';
+      pause.setAttribute('aria-label', on ? 'Pause movement' : 'Play movement');
+    };
+    dots.forEach((b, k) => b.addEventListener('click', () => { play(false); go(k); }));
+    pause.addEventListener('click', () => play(!timer));
+    play(!calm);
+  }
+
+  /* gentle reveal while scrolling */
+  if (!calm && 'IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(list => list.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.head,.sp,.col,.feat,.about-section-heading,.about-pillars article,.about-services article,.about-feature-image').forEach(x => { x.classList.add('rv'); seen.observe(x); });
+  }
 })();
